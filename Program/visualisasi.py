@@ -15,6 +15,18 @@ FILE_NN = "hasil_nn.xlsx"
 FILE_ACO = "hasil_aco.xlsx"
 FILE_BRUTE_FORCE = "hasil_brute_force.xlsx"
 
+# Rute aktual berdasarkan hasil observasi
+RUTE_AKTUAL = [
+    "G",
+    "A6",
+    "A4",
+    "A5",
+    "A2",
+    "A1",
+    "A3",
+    "G"
+]
+
 
 def baca_koordinat() -> dict[str, tuple[float, float]]:
     """
@@ -313,6 +325,27 @@ def buat_visualisasi_rute(
     )
 
 
+def hitung_total_waktu(
+    rute: list[str],
+    matriks: pd.DataFrame
+) -> float:
+    """
+    Menghitung total waktu tempuh dari suatu rute.
+    """
+
+    total = 0.0
+
+    for indeks in range(len(rute) - 1):
+        asal = rute[indeks]
+        tujuan = rute[indeks + 1]
+
+        total += float(
+            matriks.loc[asal, tujuan]
+        )
+
+    return total
+
+
 def main() -> None:
     try:
         posisi = baca_koordinat()
@@ -322,6 +355,11 @@ def main() -> None:
         rute_aco, waktu_aco = baca_rute_aco()
         rute_bf, waktu_bf = baca_rute_brute_force()
 
+        waktu_aktual = hitung_total_waktu(
+            RUTE_AKTUAL,
+            matriks
+        )
+
         print("\nRute Nearest Neighbor:")
         print(" -> ".join(rute_nn))
 
@@ -330,6 +368,9 @@ def main() -> None:
 
         print("\nRute Brute Force:")
         print(" -> ".join(rute_bf))
+
+        print("\nRute Aktual Sopir:")
+        print(" -> ".join(RUTE_AKTUAL))
 
         buat_visualisasi_rute(
             rute_nn,
@@ -356,6 +397,15 @@ def main() -> None:
             matriks,
             "Rute Optimal Brute Force",
             "rute_brute_force.png"
+        )
+
+        buat_visualisasi_rute(
+            RUTE_AKTUAL,
+            waktu_aktual,
+            posisi,
+            matriks,
+            "Rute Aktual Sopir",
+            "rute_aktual_sopir_detail.png"
         )
 
     except FileNotFoundError as error:

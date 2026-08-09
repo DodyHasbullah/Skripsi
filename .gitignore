@@ -1,0 +1,13 @@
+# Virtual environment Python
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# File sementara Microsoft Excel / Word
+~$*
+
+# macOS
+.DS_Store

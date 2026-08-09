@@ -478,10 +478,12 @@ def main() -> None:
             "rute_terbaik_aco.png"
         )
 
+        # Nama file dibedakan dari keluaran visualisasi.py
+        # agar gambar rute Nearest Neighbor tidak saling menimpa
         gambar_satu_rute(
             rute_nn,
             f"Rute Nearest Neighbor ({waktu_nn:.0f} menit)",
-            "rute_nearest_neighbor.png"
+            "rute_nearest_neighbor_ringkas.png"
         )
 
         gambar_satu_rute(
@@ -494,7 +496,7 @@ def main() -> None:
         print("1. hasil_perbandingan_akhir.xlsx")
         print("2. grafik_perbandingan_total_waktu.png")
         print("3. rute_terbaik_aco.png")
-        print("4. rute_nearest_neighbor.png")
+        print("4. rute_nearest_neighbor_ringkas.png")
         print("5. rute_aktual_sopir.png")
 
     except Exception as error:
