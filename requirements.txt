@@ -1,0 +1,18 @@
+# Pustaka Python yang digunakan program optimasi rute
+#
+# Cara pasang di komputer lain:
+#   python -m venv .venv
+#   .venv/bin/pip install -r requirements.txt        (macOS / Linux)
+#   .venv\Scripts\pip install -r requirements.txt    (Windows)
+#
+# Urutan menjalankan program (dari folder utama, bukan dari folder Program):
+#   python Program/aco.py
+#   python Program/nearest_neighbor.py
+#   python Program/brute_force.py
+#   python Program/perbandingan.py
+#   python Program/visualisasi.py
+
+pandas==2.3.3
+numpy==2.0.2
+matplotlib==3.9.4
+openpyxl==3.1.5
