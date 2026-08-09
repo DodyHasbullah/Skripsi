@@ -8,7 +8,7 @@ import pandas as pd
 # KONFIGURASI
 # ============================================================
 NAMA_FILE = "dataset.xlsx"
-NAMA_SHEET = "Matriks Kosong"
+NAMA_SHEET = "Matriks Waktu Tempuh"
 TITIK_AWAL = "G"
 NAMA_FILE_HASIL = "hasil_nn.xlsx"
 

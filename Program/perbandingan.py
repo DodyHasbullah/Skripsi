@@ -11,7 +11,7 @@ import pandas as pd
 # KONFIGURASI
 # ============================================================
 NAMA_FILE = "dataset.xlsx"
-NAMA_SHEET = "Matriks Kosong"
+NAMA_SHEET = "Matriks Waktu Tempuh"
 FILE_HASIL_ACO = "hasil_aco.xlsx"
 TITIK_AWAL = "G"
 

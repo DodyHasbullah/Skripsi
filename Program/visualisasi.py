@@ -9,7 +9,7 @@ import pandas as pd
 # ============================================================
 FILE_DATASET = "dataset.xlsx"
 SHEET_KOORDINAT = "Dataset Rute"
-SHEET_MATRIKS = "Matriks Kosong"
+SHEET_MATRIKS = "Matriks Waktu Tempuh"
 
 FILE_NN = "hasil_nn.xlsx"
 FILE_ACO = "hasil_aco.xlsx"

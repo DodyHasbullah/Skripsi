@@ -3,7 +3,7 @@ import pandas as pd
 # Membaca Sheet Matriks
 matriks = pd.read_excel(
     "dataset.xlsx",
-    sheet_name="Matriks Kosong",
+    sheet_name="Matriks Waktu Tempuh",
     index_col=0
 )
 
